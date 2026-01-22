@@ -16,6 +16,6 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@cj-tech-master/excelts": "^4.2.3"
+    "@cj-tech-master/excelts": "^5.0.0"
   }
 }
